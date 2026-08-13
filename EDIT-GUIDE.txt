@@ -1,0 +1,135 @@
+EDIT GUIDE — NUSALINK WEBSITE
+===============================
+
+Website ini dibuat dengan HTML + CSS + JavaScript biasa.
+Tidak perlu npm, framework, database, atau proses build.
+
+FILE UTAMA
+----------
+index.html              = Home
+about.html              = About
+how-we-work.html        = Cara kerja
+partners.html           = Daftar partner
+partner-with-us.html    = Form calon mitra
+assets/css/style.css    = warna, ukuran, layout
+assets/js/main.js       = menu mobile + form WhatsApp
+assets/images/          = gambar website
+
+1. GANTI NusaLink
+-------------------
+Cari teks:
+NusaLink
+
+Lalu replace semua dengan nama brand Anda.
+Gunakan fitur Find & Replace di VS Code / Notepad++.
+
+2. GANTI NOMOR WHATSAPP
+-----------------------
+A. Di assets/js/main.js:
+const BUSINESS_WHATSAPP = "6281234567890";
+
+B. Di footer setiap file HTML:
+https://wa.me/087781998529
++62 877-8199-8529
+
+Gunakan format internasional tanpa tanda + untuk link.
+
+3. GANTI EMAIL
+--------------
+Cari:
+hello@nusalink.id
+
+4. GANTI HOTEL MITRA
+--------------------
+Cari:
+NAMA HOTEL MITRA
+LOKASI HOTEL
+
+Edit di:
+index.html
+partners.html
+
+5. GANTI FOTO HERO
+------------------
+Pilihan paling mudah:
+- Masukkan foto ke assets/images/
+- Misalnya nama file: hero.jpg
+- Buka assets/css/style.css
+- Cari:
+url("../images/hero-placeholder.svg")
+- Ganti menjadi:
+url("../images/hero.jpg")
+
+6. GANTI FOTO HOTEL
+-------------------
+Masukkan foto ke assets/images/, misalnya hotel.jpg.
+Lalu di index.html dan partners.html cari:
+assets/images/hotel-placeholder.svg
+
+Ganti menjadi:
+assets/images/hotel.jpg
+
+7. GANTI WARNA
+--------------
+Buka assets/css/style.css.
+Di paling atas ada:
+:root {
+  --bg: ...
+  --green: ...
+  --sand: ...
+  --blue: ...
+}
+
+Cukup ganti kode HEX.
+
+8. FORM CALON MITRA
+-------------------
+Form tidak memakai database.
+Saat dikirim, browser membuka WhatsApp dengan pesan otomatis.
+Nomor tujuan diatur di assets/js/main.js.
+
+9. UPLOAD KE HOSTING
+--------------------
+Upload semua file dan folder ke public_html.
+
+Pastikan struktur seperti:
+public_html/
+  index.html
+  about.html
+  how-we-work.html
+  partners.html
+  partner-with-us.html
+  assets/
+
+10. DOMAIN
+----------
+Jika domain sudah diarahkan ke hosting, index.html otomatis menjadi halaman utama.
+
+CATATAN
+-------
+Versi ini sengaja memakai placeholder agar struktur bisa langsung diuji.
+Setelah Anda memberikan:
+- nama brand
+- nomor WhatsApp
+- email
+- nama hotel
+- lokasi
+- logo
+- foto
+saya bisa bantu isi semuanya pada versi berikutnya.
+
+NUSALINK BRAND
+==============
+Logo:
+assets/images/nusalink-logo.png
+
+Palet utama:
+Navy       #051941
+Deep Blue  #062B66
+Royal Blue #074088
+Ocean Blue #19A6E5
+Gold       #B0761E
+Light Gold #F0C561
+Warm White #F3F3EF
+
+Warna dapat diedit di bagian :root dalam assets/css/style.css.

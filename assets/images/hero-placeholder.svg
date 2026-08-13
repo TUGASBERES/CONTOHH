@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+  <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#19a6e5"/>
+    <stop offset="1" stop-color="#f0c561"/>
+  </linearGradient>
+</defs>
+<rect width="1600" height="1000" fill="url(#sky)"/>
+<path d="M0 600 C260 520 380 520 620 610 C830 690 1020 530 1220 560 C1390 585 1490 640 1600 620 L1600 1000 L0 1000Z" fill="#074088"/>
+<path d="M0 700 C250 640 450 690 670 730 C900 770 1160 670 1600 730 L1600 1000 L0 1000Z" fill="#051941"/>
+<path d="M0 820 C300 760 520 800 760 830 C1030 865 1300 790 1600 840 L1600 1000 L0 1000Z" fill="#b0761e"/>
+<text x="80" y="910" font-family="Arial, sans-serif" font-size="30" fill="#ffffff" opacity="0.7">GANTI FILE INI DENGAN FOTO HERO NTB / HOTEL ANDA</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#dfe7f2"/>
+<rect x="160" y="160" width="880" height="500" rx="18" fill="#f3f3ef"/>
+<rect x="220" y="230" width="760" height="340" rx="8" fill="#d6b164"/>
+<rect x="280" y="290" width="150" height="190" fill="#074088"/>
+<rect x="525" y="290" width="150" height="190" fill="#074088"/>
+<rect x="770" y="290" width="150" height="190" fill="#074088"/>
+<rect x="520" y="500" width="160" height="160" fill="#051941"/>
+<text x="600" y="725" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#051941">GANTI DENGAN FOTO HOTEL MITRA</text>
+</svg>

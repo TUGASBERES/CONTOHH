@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#e9edf3"/>
+<circle cx="190" cy="330" r="110" fill="#051941" opacity=".95"/>
+<ellipse cx="480" cy="340" rx="190" ry="85" fill="#074088" opacity=".90"/>
+<ellipse cx="825" cy="360" rx="240" ry="95" fill="#f0c561" opacity=".95"/>
+<circle cx="1080" cy="380" r="55" fill="#19a6e5" opacity=".92"/>
+<path d="M250 335 C330 290 365 380 460 338 C560 294 620 390 720 352 C820 315 890 390 990 362" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+<text x="70" y="600" font-family="Arial, sans-serif" font-size="28" fill="#051941">ABSTRACT NTB COVERAGE • EDIT / REPLACE IF NEEDED</text>
+</svg>
